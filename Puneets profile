@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Name | ECE Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>1st Year ECE Student | Core + Software Enthusiast</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a first-year Electronics and Communication Engineering student 
+    passionate about embedded systems, circuits, and software development.
+    Currently exploring both core electronics and programming.
+  </p>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+
+  <h3>⚡ Core ECE</h3>
+  <ul>
+    <li>Basic Circuit Analysis</li>
+    <li>Electronics Fundamentals</li>
+    <li>Arduino (Learning)</li>
+  </ul>
+
+  <h3>💻 Software</h3>
+  <ul>
+    <li>C Programming</li>
+    <li>Python</li>
+    <li>HTML & CSS</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p>• Mini LED Circuit Project</p>
+  <p>• Basic Python Automation Script</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: yourmail@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Your Name</p>
+</footer>
+
+</body>
+</html>
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+header {
+  background: #1f1f1f;
+  text-align: center;
+  padding: 40px;
+  border-bottom: 2px solid #00adb5;
+}
+
+section {
+  margin: 30px;
+  padding: 20px;
+  background: #1e1e1e;
+  border-radius: 10px;
+}
+
+h1, h2, h3 {
+  color: #00adb5;
+}
+
+ul {
+  list-style-type: square;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1f1f1f;
+  margin-top: 20px;
+}
